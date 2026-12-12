@@ -1,0 +1,23 @@
+.apartment-view{position:absolute;inset:0}
+.apartment-view canvas:focus{outline:none}
+.walk-toggle{position:absolute;top:22px;right:22px;z-index:20;display:flex;align-items:center;gap:8px;min-height:46px;padding:0 15px;border:1px solid var(--line);border-radius:15px;background:var(--glass);color:var(--text);font-size:12px;font-weight:600;box-shadow:0 10px 36px #101a1426;backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px)}
+.walk-toggle:hover,.walk-toggle[aria-pressed=true]{background:#779681a8}
+.coordinate-label{display:block;color:#365b46;background:#f8faf2df;border-radius:5px;padding:2px 4px;font-size:10px;font-weight:600;white-space:nowrap;pointer-events:none}
+.grid-help,.walk-help{position:absolute;z-index:20;padding:8px 11px;border:1px solid var(--line);border-radius:11px;background:var(--glass);color:var(--text);font-size:11px;pointer-events:none;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+.grid-help{top:80px;left:22px}
+.walk-help{left:50%;bottom:82px;transform:translateX(-50%);white-space:nowrap}
+.pointer-coarse,.walk-pad{display:none}
+.walk-pad{position:absolute;z-index:20;left:16px;bottom:calc(84px + env(safe-area-inset-bottom));grid-template-columns:repeat(3,56px);grid-template-rows:repeat(2,56px);gap:6px;touch-action:none;user-select:none;-webkit-user-select:none}
+.walk-key{display:grid;place-items:center;border:1px solid var(--line);border-radius:18px;background:var(--glass);color:var(--text);box-shadow:0 8px 24px #101a1430;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);touch-action:none;-webkit-touch-callout:none}
+.walk-key:active{background:#9dc8ad60}
+.walk-key.up{grid-area:1/2}.walk-key.left{grid-area:2/1}.walk-key.down{grid-area:2/2}.walk-key.right{grid-area:2/3}
+@media(pointer:coarse),(max-width:650px){
+  .walk-pad{display:grid}
+  .pointer-coarse{display:inline}.pointer-fine{display:none}
+}
+@media(max-width:650px){
+  .walk-toggle{top:12px;right:12px;min-height:48px;padding:0 14px;font-size:13px}
+  .grid-help{top:70px;left:12px}
+  .walk-help{top:70px;bottom:auto}
+  .walk-pad{bottom:calc(24px + env(safe-area-inset-bottom))}
+}

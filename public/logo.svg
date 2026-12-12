@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Havenfold">
+  <defs>
+    <linearGradient id="hf-bg" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#86a893"/>
+      <stop offset="1" stop-color="#2f4d3d"/>
+    </linearGradient>
+    <linearGradient id="hf-left" x1="14" y1="18" x2="32" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e3eee6"/>
+    </linearGradient>
+    <linearGradient id="hf-right" x1="32" y1="18" x2="50" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cfe0d4"/>
+      <stop offset="1" stop-color="#a9c4b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#hf-bg)"/>
+  <path d="M14 31 32 15v33H17a3 3 0 0 1-3-3z" fill="url(#hf-left)"/>
+  <path d="M32 15l18 16v14a3 3 0 0 1-3 3H32z" fill="url(#hf-right)"/>
+  <path d="M32 15v33" stroke="#2f4d3d" stroke-opacity=".18" stroke-width="1"/>
+  <path d="M27.5 48V39a4.5 4.5 0 0 1 9 0v9z" fill="#2f4d3d"/>
+</svg>

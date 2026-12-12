@@ -1,0 +1,30 @@
+.dashboard{width:100%;height:100dvh;overflow:auto;background:radial-gradient(circle at 50% 20%,#61816b30,transparent 50%),var(--surface);color:var(--text)}
+.dashboard-brand{height:74px;padding:0 28px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);background:var(--glass)}
+.dashboard-brand strong{font:700 16px Manrope,sans-serif}.dashboard-brand button{margin-left:auto;color:var(--muted)}
+.dashboard-loading{display:grid;place-items:center;height:60%;color:var(--muted)}
+.login-card{display:block;width:min(420px,calc(100% - 32px));margin:10vh auto;padding:32px;border:1px solid var(--line);border-radius:24px;background:var(--glass);box-shadow:0 25px 70px #0003;backdrop-filter:blur(24px)}
+.dashboard h1{font:600 28px Manrope,sans-serif;letter-spacing:-.8px;margin:9px 0 24px}.dashboard p{color:var(--muted);font-size:13px;line-height:1.5}
+.login-card form{display:grid;gap:14px}.dashboard label{display:grid;gap:6px;color:var(--muted);font-size:11px;font-weight:700}
+.dashboard input{width:100%;min-width:0;padding:12px;border:1px solid var(--line);border-radius:11px;background:var(--surface);color:var(--text)}
+.secondary-button{padding:10px 14px;border:1px solid var(--line);border-radius:11px}
+.dashboard-error{padding:11px 12px;border-radius:10px;background:#ad514426;color:#f19c8f!important}
+.homes-dashboard{display:block;max-width:980px;margin:0 auto;padding:54px 28px}
+.homes-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.homes-heading button{display:flex;align-items:center;gap:7px}.homes-heading h1{margin:0}
+.pending-home{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:4px 0 20px;padding:18px;border:1px solid #a6d2bd50;border-radius:16px;background:#8ebca31b}.pending-home p{margin:5px 0 0}
+.home-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.home-card{display:flex;align-items:center;gap:13px;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--glass);text-align:left}.home-card:hover{border-color:var(--accent)}.home-card svg:last-child{margin-left:auto}
+.home-card-icon{display:grid;place-items:center;width:45px;height:45px;border-radius:13px;background:#89b99b32}
+.homes-empty{display:grid;justify-items:center;gap:10px;padding:54px 20px;border:1px dashed var(--line);border-radius:20px;color:var(--muted);text-align:center}.homes-empty strong{color:var(--text)}.homes-empty span{font-size:12px}
+.join-home{margin-top:24px}.join-home summary{cursor:pointer;color:var(--muted);font-size:12px}.join-controls{display:flex;align-items:end;gap:10px;max-width:500px;margin-top:12px}.join-controls label{flex:1}
+@media(max-width:600px){
+  .dashboard-brand{height:auto;min-height:56px;padding:env(safe-area-inset-top) 16px 0}
+  .dashboard-brand button{min-height:44px;padding:0 4px}
+  .login-card{margin:6vh auto;padding:26px 20px}
+  .login-card .primary,.login-card .secondary-button{min-height:48px}
+  .dashboard input{font-size:16px}
+  .homes-dashboard{padding:24px 16px calc(32px + env(safe-area-inset-bottom))}
+  .homes-heading{align-items:center}.homes-heading h1{font-size:26px}
+  .pending-home{align-items:stretch;flex-direction:column}
+  .home-cards{grid-template-columns:1fr}
+  .join-home summary{min-height:44px;display:flex;align-items:center}
+  .join-controls{flex-direction:column;align-items:stretch}.join-controls button{min-height:46px}
+}
