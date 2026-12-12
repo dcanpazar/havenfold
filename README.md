@@ -59,7 +59,7 @@ Shared furniture storage requires a Supabase project; no project or accounts are
 
 ## Deployment
 
-The GitHub Actions workflow builds and deploys to GitHub Pages when manually triggered. Select GitHub Actions as the repository Pages source. Vite uses relative asset paths for project repositories. A deployed app needs its public Supabase configuration at build time; never place service-role credentials in frontend environment variables. The local-only import server is not deployed by this workflow.
+The GitHub Actions workflow runs the tests, builds, and deploys to GitHub Pages on every push to `main` (or when triggered manually). The live app is https://dcanpazar.github.io/havenfold/. The build reads `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` from repository secrets; set them with `gh secret set -f .env.local`. Never place service-role credentials in frontend environment variables. In Supabase, add the live URL under **Authentication → URL Configuration** so confirmation emails link to the deployed app. The local-only import server is not deployed by this workflow.
 
 ## Verification limitations
 
